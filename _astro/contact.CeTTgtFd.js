@@ -1,0 +1,1 @@
+document.querySelector(`.place form`)?.addEventListener(`submit`,e=>{e.preventDefault();let t=document.querySelector(`.place .status`);t.textContent=t.dataset.sent});
